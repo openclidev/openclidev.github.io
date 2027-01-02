@@ -22,6 +22,12 @@
     <loc>https://opencli.dev/docs/code-generation-go</loc>
   </url>
   <url>
+    <loc>https://opencli.dev/docs/code-generation-yargs</loc>
+  </url>
+  <url>
+    <loc>https://opencli.dev/docs/code-generation-click</loc>
+  </url>
+  <url>
     <loc>https://opencli.dev/docs/man-pages</loc>
   </url>
   <url>

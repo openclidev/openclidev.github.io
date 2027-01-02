@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/070vi_sojwha8.css","style"]
+:HL["/_next/static/chunks/264n2o258nesa.css","style"]
+:HL["/_next/static/chunks/3gq9s-jvb7rvj.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"code-generation-click","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"docs","h":96,"c":"$Q2"}]]
+0:{"b":"TbCgLNC9s1Wo1efwwe82N","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

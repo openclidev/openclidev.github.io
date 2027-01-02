@@ -1,0 +1,33 @@
+"""The implementation of the `pleasantries` commands."""
+
+import click
+
+from .gencli.actions_gen import Actions
+from .gencli.params_gen import (
+    PleasantriesFarewellArgs,
+    PleasantriesFarewellFlags,
+    PleasantriesFarewellLanguage,
+    PleasantriesGreetArgs,
+    PleasantriesGreetFlags,
+    PleasantriesGreetLanguage,
+)
+
+
+class PleasantriesActions(Actions):
+    def __init__(self, version: str) -> None:
+        self._version = version
+
+    def pleasantries_greet(
+        self, args: PleasantriesGreetArgs, flags: PleasantriesGreetFlags
+    ) -> None:
+        english = flags.language == PleasantriesGreetLanguage.ENGLISH
+        click.echo(f"{'Hello' if english else 'Hola'} {args.name}")
+
+    def pleasantries_farewell(
+        self, args: PleasantriesFarewellArgs, flags: PleasantriesFarewellFlags
+    ) -> None:
+        english = flags.language == PleasantriesFarewellLanguage.ENGLISH
+        click.echo(f"{'Good bye' if english else 'Adios'} {args.name}")
+
+    def version(self) -> str:
+        return self._version

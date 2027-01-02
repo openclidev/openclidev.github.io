@@ -94,4 +94,5 @@ The full spec is described by JSON Schema - https://github.com/bcdxn/opencli/tre
   - [Cobra](https://cobra.dev)
   - [Urfave CLI](https://cli.urfave.org)
   - [Yargs](https://yargs.js.org)
+  - [Click](https://click.palletsprojects.com)
   - [Commander.JS](https://github.com/tj/commander.js/)
